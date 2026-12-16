@@ -2,7 +2,7 @@
 
 147 questions that ask for one sales or revenue metric, calculated from one or two small tables. Every question states the rule to use, so there is one right number. Each item also stores the wrong numbers that come from ignoring one part of the rule.
 
-All companies, accounts, deals, reps, amounts and exchange rates are made up by a script. No real business data was used.
+All companies, accounts, deals, reps, amounts and exchange rates are simulated by a script. No real business data was used.
 
 **What it measures:** calculation from a stated rule. **What it does not measure:** RevOps judgement, such as choosing a definition, spotting bad data or deciding what to do about a number. In real work several of these metrics have more than one accepted definition; here the question always picks one.
 

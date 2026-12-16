@@ -2,7 +2,7 @@
 
 Usage: python generate.py [output.jsonl]
 
-Every company, account, deal and rep is made up and has a neutral label.
+Every company, account, deal and rep is simulated and has a neutral label.
 """
 import json
 import random
@@ -53,7 +53,7 @@ def day_out(r, quarter):
 
 
 def rates(r):
-    """Made-up exchange rates into USD."""
+    """Simulated exchange rates into USD."""
     return {'USD': F(1), 'EUR': F(r.choice((105, 110, 115, 120)), 100),
             'GBP': F(r.choice((125, 130, 135, 140)), 100)}
 
